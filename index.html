@@ -1,4 +1,429 @@
-<h1>Sistema de Gestion web</h1>
-<h2>Plataforma para administrar clientes,citas,servicios y productos</h2>
-<h3>Desarrollado por Daniel Guevara</h3>
-<h4>semana 2 </h4>
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Life Computer | Soluciones Informáticas</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #eef4fa;
+            color: #14243d;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #081c40;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 38px;
+        }
+
+        header p {
+            margin: 5px;
+            font-size: 20px;
+        }
+
+        nav {
+            background: #075bb5;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #90dfff;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 25px auto;
+            padding: 0 16px;
+        }
+
+        section, aside {
+            background: white;
+            padding: 26px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        h2 {
+            color: #075bb5;
+            margin-top: 0;
+        }
+
+        h3 {
+            color: #081c40;
+        }
+
+        img {
+            display: block;
+            width: 350px;
+            max-width: 100%;
+            margin: 20px auto;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        iframe {
+            display: block;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border: 0;
+            border-radius: 10px;
+        }
+
+        aside {
+            border-left: 5px solid #0789df;
+            background: #eaf5ff;
+        }
+
+        a {
+            color: #075bb5;
+        }
+
+        footer {
+            background: #081c40;
+            color: white;
+            text-align: center;
+            padding: 25px 20px;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ENCABEZADO PRINCIPAL -->
+
+    <header>
+        <h1>LIFE COMPUTER</h1>
+        <p>Soluciones Informáticas</p>
+        <p>Tecnología y soluciones a tu alcance</p>
+    </header>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+
+    <nav aria-label="Menú principal">
+
+        <a href="#inicio">Inicio</a>
+
+        <a href="#quienes-somos">Quiénes Somos</a>
+
+        <a href="#servicios">Servicios</a>
+
+        <a href="#contacto">Contacto</a>
+
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main>
+
+        <!-- SECCIÓN INICIO -->
+
+        <section id="inicio">
+
+            <h2>Inicio</h2>
+
+            <p>
+                Bienvenidos a Life Computer, un emprendimiento
+                dedicado a brindar soluciones informáticas
+                integrales para hogares, negocios, empresas
+                e instituciones.
+            </p>
+
+            <p>
+                Ofrecemos servicios tecnológicos orientados
+                a mejorar el rendimiento, la seguridad y
+                la conectividad de nuestros clientes.
+            </p>
+
+        </section>
+
+        <!-- SECCIÓN QUIÉNES SOMOS -->
+
+        <section id="quienes-somos">
+
+            <h2>Quiénes Somos</h2>
+
+            <p>
+                Life Computer es un emprendimiento dedicado
+                a ofrecer soluciones informáticas integrales
+                para hogares, negocios, empresas e instituciones.
+                Nuestro objetivo es satisfacer las necesidades
+                tecnológicas de nuestros clientes mediante
+                servicios de mantenimiento preventivo y
+                correctivo, reparación de computadoras,
+                instalación de sistemas operativos,
+                configuración de redes informáticas y
+                soporte técnico especializado.
+            </p>
+
+            <p>
+                También ofrecemos soluciones de videovigilancia,
+                cableado estructurado, fibra óptica,
+                mantenimiento de servidores, virtualización
+                y respaldo de información. Reconocemos la
+                importancia de la tecnología en las actividades
+                educativas, laborales y empresariales, por lo
+                que buscamos proporcionar soluciones eficientes,
+                seguras y confiables. Nuestro compromiso se
+                fundamenta en la responsabilidad, la innovación,
+                la atención personalizada y la calidad del
+                servicio. A través de esta página web buscamos
+                presentar nuestros servicios, facilitar la
+                comunicación con nuestros clientes y contribuir
+                al desarrollo tecnológico de nuestra comunidad.
+            </p>
+
+            <img
+                src="logo.webp"
+                alt="Logotipo de Life Computer Soluciones Informáticas">
+
+        </section>
+
+        <!-- SECCIÓN SERVICIOS -->
+
+        <section id="servicios">
+
+            <h2>Servicios</h2>
+
+            <article>
+
+                <h3>Nuestras soluciones tecnológicas</h3>
+
+                <ul>
+
+                    <li>
+                        Mantenimiento preventivo y correctivo
+                        de computadoras y laptops.
+                    </li>
+
+                    <li>
+                        Diagnóstico y reparación de equipos
+                        informáticos.
+                    </li>
+
+                    <li>
+                        Instalación de sistemas operativos
+                        y programas.
+                    </li>
+
+                    <li>
+                        Instalación y configuración de cámaras
+                        de videovigilancia CCTV.
+                    </li>
+
+                    <li>
+                        Instalación y configuración de redes
+                        informáticas.
+                    </li>
+
+                    <li>
+                        Cableado estructurado y fibra óptica.
+                    </li>
+
+                    <li>
+                        Mantenimiento de servidores y centros
+                        de datos.
+                    </li>
+
+                    <li>
+                        Virtualización y respaldo de información.
+                    </li>
+
+                    <li>
+                        Configuración de switches, routers
+                        y puntos de acceso.
+                    </li>
+
+                    <li>
+                        Soporte técnico presencial y remoto.
+                    </li>
+
+                </ul>
+
+            </article>
+
+            <!-- VIDEO PUBLICITARIO MEDIANTE IFRAME -->
+
+            <article id="video">
+
+                <h3>Conoce nuestros servicios</h3>
+
+                <p>
+                    Descubre las soluciones informáticas
+                    que Life Computer ofrece para ti.
+                </p>
+
+                <iframe
+                    src="https://www.youtube.com/embed/Q-xwwBCur3k"
+                    title="Life Computer - Soluciones Informáticas"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+
+                <p>
+                    Si el video no se reproduce,
+                    puedes visualizarlo directamente en
+                    <a
+                        href="https://www.youtube.com/watch?v=Q-xwwBCur3k"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        YouTube.
+                    </a>
+                </p>
+
+            </article>
+
+        </section>
+
+        <!-- INFORMACIÓN COMPLEMENTARIA -->
+
+        <aside>
+
+            <h2>Información adicional</h2>
+
+            <h3>Promociones y atención</h3>
+
+            <p>
+                Consulta nuestras promociones de mantenimiento
+                preventivo y correctivo mediante nuestros
+                canales de contacto.
+            </p>
+
+            <p>
+                Ofrecemos atención personalizada y soporte
+                técnico previa coordinación con el cliente.
+            </p>
+
+            <h3>Recomendaciones tecnológicas</h3>
+
+            <ul>
+                <li>Realizar respaldos periódicos de información.</li>
+                <li>Mantener los sistemas operativos actualizados.</li>
+                <li>Realizar mantenimiento preventivo de los equipos.</li>
+                <li>Utilizar contraseñas seguras.</li>
+            </ul>
+
+        </aside>
+
+        <!-- SECCIÓN CONTACTO -->
+
+        <section id="contacto">
+
+            <h2>Contacto</h2>
+
+            <p>
+                <strong>Correo electrónico:</strong>
+
+                <a href="mailto:kd.guevara@uea.edu.ec">
+                    kd.guevara@uea.edu.ec
+                </a>
+            </p>
+
+            <p>
+                <strong>Teléfono:</strong>
+
+                <a href="tel:+593979170523">
+                    0979170523
+                </a>
+            </p>
+
+            <p>
+                <strong>Dirección:</strong>
+                Santa Rita, Pinos y Chilla.
+            </p>
+
+            <p>
+                <strong>Facebook:</strong>
+
+                <a
+                    href="https://www.facebook.com/lifecomputerec"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    LifeComputerEC
+                </a>
+            </p>
+
+            <p>
+                <strong>Instagram:</strong>
+
+                <a
+                    href="https://www.instagram.com/lifecomputerec/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    @lifecomputerec
+                </a>
+            </p>
+
+            <p>
+                <strong>WhatsApp:</strong>
+
+                <a
+                    href="https://wa.me/593979170523"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Escríbenos por WhatsApp
+                </a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+
+        <p>Universidad Estatal Amazónica</p>
+
+        <p>Estudiante: Daniel Guevara</p>
+
+        <p>Asignatura: DESARROLLO DE APLICACIONES WEB</p>
+
+        <p>4to semestre - 2026</p>
+
+        <p>&copy; 2026 Life Computer - Soluciones Informáticas</p>
+
+    </footer>
+
+</body>
+
+</html>
